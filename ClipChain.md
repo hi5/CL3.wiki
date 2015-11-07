@@ -1,7 +1,8 @@
 Available as of CL3 v1.5
 
 The CL3 ClipChain plugin allows you to cycle through a predefined clipboard history.  
-With each paste it advances to the next item in the chain. When the last item is reached it moves back to the start.  
+With each paste it advances to the next item in the chain. The item to be pasted next is indicated in the listview with a ```>>```.  
+When the last item is reached it moves back to the start.  
 This can be useful if you need to paste the same data into several documents or programs in a particular order.
 
 **Usage:**
