@@ -1,3 +1,3 @@
 # Plugins
 
-* ClipChain
+* [ClipChain](ClipChain)
